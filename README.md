@@ -93,3 +93,6 @@ We only go back to the live site / server / GSC when we need **new** data.
 - تاریخ‌ها `YYYY-MM-DD`؛ کد زبان‌ها `fa`، `en`، `de`.
 - فایل‌های CSV با UTF-8 و ردیف عنوان (نمونه در `templates/`).
 - هرگز رمز، دامپ دیتابیس یا رسانه commit نشود.
+
+## Scripts included / اسکریپت‌های آماده
+`04-our-work/scripts/` has a sitemap crawler (`crawl_site.py`) and WordPress exporters (media map, content inventory) — see its README.
