@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+# Secrets — never commit
+.env
+*.pem
+*.key
+wp-config.php
+# Heavy / private content (kept locally only; see each folder's README)
+02-media-source/*
+!02-media-source/README.md
+03-raw-telegram-export/*
+!03-raw-telegram-export/README.md
+13-media/library/*
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.mp4
+*.mov
+*.psd
