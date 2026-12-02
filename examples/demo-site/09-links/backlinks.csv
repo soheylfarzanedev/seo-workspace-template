@@ -1,0 +1,4 @@
+source_url,target_url,anchor,type,strength,status,first_seen,notes
+https://food-blog-d.example/best-coffee-shops/,https://brewandbean.example/,Brew & Bean,editorial,medium,live,2026-10-14,Fake example link
+https://city-guide-e.example/cafes/,https://brewandbean.example/visit/,specialty coffee shop,directory,low,live,2026-11-02,
+https://arabic-food-f.example/coffee/,https://brewandbean.example/ar/,حبوب قهوة مختصة,editorial,medium,pending,2026-11-30,Awaiting publication

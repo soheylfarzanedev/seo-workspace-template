@@ -1,0 +1,13 @@
+keyword,lang,intent,cluster,target_url,volume,difficulty,priority,status,current_pos,notes
+specialty coffee beans,en,commercial,beans,https://brewandbean.example/shop/coffee-beans/,,,high,targeting,14,Main category page
+buy coffee beans online,en,transactional,beans,https://brewandbean.example/shop/coffee-beans/,,,high,targeting,22,
+single origin coffee,en,commercial,beans,https://brewandbean.example/shop/single-origin/,,,medium,planned,,New page needed
+how to brew pour over,en,informational,guides,https://brewandbean.example/blog/pour-over-guide/,,,medium,targeting,17,Guide exists; needs refresh
+french press ratio,en,informational,guides,https://brewandbean.example/blog/french-press-ratio/,,,low,planned,,
+specialty coffee shop near me,en,local,local,https://brewandbean.example/visit/,,,high,targeting,9,Check Google Business Profile
+best espresso beans,en,commercial,beans,https://brewandbean.example/shop/espresso-beans/,,,medium,planned,,
+حبوب قهوة مختصة,ar,commercial,beans,https://brewandbean.example/ar/shop/coffee-beans/,,,high,targeting,12,Arabic category page
+شراء قهوة اون لاين,ar,transactional,beans,https://brewandbean.example/ar/shop/,,,medium,planned,,
+طريقة تحضير القهوة المقطرة,ar,informational,guides,https://brewandbean.example/ar/blog/pour-over-guide/,,,medium,planned,,Translate English guide
+مقهى قهوة مختصة,ar,local,local,https://brewandbean.example/ar/visit/,,,high,targeting,8,
+افضل قهوة اسبريسو,ar,commercial,beans,https://brewandbean.example/ar/shop/espresso-beans/,,,low,planned,,

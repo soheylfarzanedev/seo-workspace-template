@@ -1,0 +1,7 @@
+id,keyword,lang,title,target_url,type,status,owner,due,published,expected_result,notes
+C-001,single origin coffee,en,Single Origin Coffee: Our Picks,https://brewandbean.example/shop/single-origin/,category,drafting,editor,2026-12-12,,Top 10 in 90 days,Needs product photos
+C-002,how to brew pour over,en,Pour Over Guide (refreshed),https://brewandbean.example/blog/pour-over-guide/,guide,review,editor,2026-12-08,,Move from pos 17 to top 10,Add video and FAQ schema
+C-003,french press ratio,en,French Press Ratio Cheat Sheet,https://brewandbean.example/blog/french-press-ratio/,guide,planned,writer,2026-12-20,,Top 20 in 90 days,
+C-004,طريقة تحضير القهوة المقطرة,ar,دليل تحضير القهوة المقطرة,https://brewandbean.example/ar/blog/pour-over-guide/,guide,planned,translator,2026-12-22,,Index and rank top 20,Translate C-002 after it is approved
+C-005,best espresso beans,en,Best Espresso Beans,https://brewandbean.example/shop/espresso-beans/,category,planned,writer,2027-01-10,,Top 15 in 90 days,
+C-006,specialty coffee shop near me,en,Visit Us: Brew & Bean Cafe,https://brewandbean.example/visit/,page,published,editor,2026-11-15,2026-11-18,Hold local pack position,Added opening hours schema

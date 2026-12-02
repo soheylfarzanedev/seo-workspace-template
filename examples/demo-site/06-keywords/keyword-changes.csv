@@ -1,0 +1,4 @@
+date,keyword,change,from,to,reason
+2026-11-20,specialty coffee beans,target_url,https://brewandbean.example/shop/,https://brewandbean.example/shop/coffee-beans/,Category page matches intent better than the shop root
+2026-11-28,حبوب قهوة مختصة,priority,medium,high,Arabic category page already ranks on page 2
+2026-12-01,single origin coffee,status,idea,planned,Approved for content plan
