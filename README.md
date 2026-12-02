@@ -16,6 +16,9 @@ Every SEO session usually starts the same way: re-crawl the site, re-pull Search
 
 Works well with WordPress (Rank Math, Polylang) but is not tied to it. Keep client data out of this public template; it must stay blank.
 
+## Example
+See [`examples/demo-site/`](examples/demo-site/) for a filled-in workspace with fake data.
+
 ## Documentation
 Full knowledge base in three languages: [English](docs/en/index.md) · [فارسی](docs/fa/index.md) · [العربية](docs/ar/index.md)
 

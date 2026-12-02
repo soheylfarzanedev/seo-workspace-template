@@ -16,6 +16,9 @@
 
 با وردپرس (Rank Math، Polylang) عالی کار می‌کند ولی وابسته به آن نیست. اطلاعات مشتری هرگز در این قالب عمومی قرار نگیرد.
 
+## نمونه
+یک workspace پرشده با داده ساختگی: [`examples/demo-site/`](examples/demo-site/)
+
 ## مستندات
 دانشنامه کامل به سه زبان: [English](docs/en/index.md) · [فارسی](docs/fa/index.md) · [العربية](docs/ar/index.md)
 

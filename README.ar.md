@@ -16,6 +16,9 @@
 
 يعمل جيداً مع ووردبريس (Rank Math وPolylang) لكنه غير مرتبط به. لا تضع بيانات العملاء في هذا القالب العام أبداً.
 
+## مثال
+مساحة عمل معبأة ببيانات وهمية: [`examples/demo-site/`](examples/demo-site/)
+
 ## التوثيق
 قاعدة المعرفة الكاملة بثلاث لغات: [English](docs/en/index.md) · [فارسی](docs/fa/index.md) · [العربية](docs/ar/index.md)
 
