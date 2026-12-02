@@ -1,3 +1,4 @@
 # 06-keywords
-**EN:** `keywords.csv` = master keyword list (cluster, intent, target URL, priority, status, current position). `keyword-changes.csv` = history of every keyword/target change. Fill volume/difficulty only from a real tool (never guess).
-**FA:** `keywords.csv` = لیست اصلی کلمات (خوشه، نیت، صفحه هدف، اولویت، وضعیت، رتبه فعلی). `keyword-changes.csv` = تاریخچه تغییرات. حجم/سختی فقط از ابزار واقعی پر شود، نه حدسی.
+`keywords.csv` = master keyword list (cluster, intent, target URL, priority, status, current position). `keyword-changes.csv` = history of every keyword/target change. Fill volume/difficulty only from a real tool (never guess).
+
+Docs: [English](../docs/en/06-keywords.md) · [فارسی](../docs/fa/06-keywords.md) · [العربية](../docs/ar/06-keywords.md)
