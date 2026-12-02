@@ -1,2 +1,4 @@
 # 03-raw-telegram-export (git-ignored)
-**EN:** Raw chat exports / client documents. Private; local only. **FA:** خروجی خام چت‌ها و مدارک مشتری؛ خصوصی و فقط محلی.
+Raw chat exports / client documents. Private; local only.
+
+Docs: [English](../docs/en/03-raw-telegram-export.md) · [فارسی](../docs/fa/03-raw-telegram-export.md) · [العربية](../docs/ar/03-raw-telegram-export.md)

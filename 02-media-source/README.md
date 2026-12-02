@@ -1,2 +1,4 @@
 # 02-media-source (git-ignored)
-**EN:** Raw client media. Local only. **FA:** رسانه خام مشتری؛ فقط محلی و در Git نیست.
+Raw client media. Local only.
+
+Docs: [English](../docs/en/02-media-source.md) · [فارسی](../docs/fa/02-media-source.md) · [العربية](../docs/ar/02-media-source.md)
